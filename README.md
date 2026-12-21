@@ -37,4 +37,5 @@ This is a design prototype, not a working app.
 
 ## Author
 
-Ganesh (Shree Pranava Ganesh N R)
+Shree Pranava Ganesh N R
+II BCA A
