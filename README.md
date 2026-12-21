@@ -1,6 +1,6 @@
 # EduOnline: Online Learning Platform (UI/UX Design)
 
-![EduOnline thumbnail](EduOnline-thumbnail.png)
+![EduOnline thumbnail](<img width="1920" height="1080" alt="EduOnline-thumbnail" src="https://github.com/user-attachments/assets/50c5be02-9c18-4312-bec5-e282c4807274" />)
 
 **EduOnline** is a mobile learning app design that helps students learn anytime, anywhere. Students can sign up, discover recommended and trending courses, preview lessons before buying and watch video classes chapter by chapter.
 
